@@ -1,3 +1,30 @@
+# AI Engineering · Transformer experiments and serving protocols
+
+This repository collects the CSCI 5942 course materials for six related experiments, from character-level modeling to GPT-2 inference. The final module defines benchmark workloads and tests for serving variable-length requests.
+
+## GPT-2 serving
+
+| Component | Benchmark or test |
+| --- | --- |
+| Reusing attention keys and values | [Cache benchmark](assignment-6/bench_kv.py) · [Cache tests](assignment-6/tests/test_kvcache.py) |
+| Allocating token blocks | [Paged cache tests](assignment-6/tests/test_paged.py) |
+| Scheduling requests | [Serving benchmark](assignment-6/bench_serve.py) · [Engine tests](assignment-6/tests/test_engine.py) |
+
+The [GPT-2 XL serving study](https://github.com/AdwaiT-ctrl/ai-lab-6) contains the implementation, timing logs and throughput comparisons for 1 GB and 4 GB cache budgets.
+
+## Related experiments
+
+- [Training and evaluating a decoder-only transformer](https://github.com/AdwaiT-ctrl/A2-FInal)
+- [Distributed training with data, tensor and pipeline parallelism](https://github.com/AdwaiT-ctrl/ai-assignment-4)
+- [LoRA rank sweep and full fine-tuning](https://github.com/AdwaiT-ctrl/ai-assignment-5)
+
+[Serving assignment and environment](assignment-6/README.md)
+
+---
+
+<details>
+<summary>Original course instructions and setup</summary>
+
 # CSCI 5942: AI Engineering — Assignments
 
 **Fall 2026 · University of Colorado Boulder**
@@ -61,3 +88,5 @@ Publicly visible solutions are an honor-code problem for you and for whoever
 copies them.
 
 ---
+
+</details>
